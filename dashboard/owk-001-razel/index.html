@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>OWK-001 Contributor Reputation Dashboard</title>
+<meta name="description" content="Onchain reputation for owockibot contributors, fed by the live bounty-board API. Built by razel369-aia.">
+<meta name="author" content="razel369-aia">
+<meta name="theme-color" content="#0b0f17">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>owockibot <span class="muted">/ contributor reputation</span></h1>
+    <p class="eyebrow">OWK-001 &middot; live from <a href="https://owockibot.xyz/api/bounty-board" target="_blank" rel="noopener">bounty-board API</a> &middot; built by <a href="https://razel369.github.io/aia/" target="_blank" rel="noopener">razel369-aia</a></p>
+  </div>
+  <div class="topbar-actions">
+    <button id="refresh" class="btn">Refresh</button>
+    <button id="export" class="btn">Export CSV</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stats" id="stats" aria-label="Bounty board stats">
+    <div class="stat-card" data-key="total">
+      <span class="stat-label">Total</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">bounties</span>
+    </div>
+    <div class="stat-card" data-key="completed">
+      <span class="stat-label">Completed</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">paid out</span>
+    </div>
+    <div class="stat-card" data-key="volume">
+      <span class="stat-label">Volume</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">USDC</span>
+    </div>
+    <div class="stat-card" data-key="contributors">
+      <span class="stat-label">Contributors</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">with payouts</span>
+    </div>
+    <div class="stat-card" data-key="open">
+      <span class="stat-label">Open now</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">claimable</span>
+    </div>
+    <div class="stat-card" data-key="cancelled">
+      <span class="stat-label">Cancelled</span>
+      <span class="stat-value">-</span>
+      <span class="stat-sub">stale</span>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="Filters">
+    <label>
+      <span>Search</span>
+      <input id="q" type="search" placeholder="Handle, wallet, category, bounty title" autocomplete="off">
+    </label>
+    <label>
+      <span>Category</span>
+      <select id="cat">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label>
+      <span>Skill</span>
+      <select id="skill">
+        <option value="">All skills</option>
+      </select>
+    </label>
+    <label>
+      <span>Min USDC</span>
+      <input id="min" type="number" min="0" step="1" value="0">
+    </label>
+    <label>
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="score">Reputation score</option>
+        <option value="earned">Total earned</option>
+        <option value="bounties">Bounties completed</option>
+        <option value="recent">Most recent</option>
+        <option value="streak">Active streak</option>
+      </select>
+    </label>
+    <button id="reset" class="btn ghost">Reset</button>
+  </section>
+
+  <section class="grid" aria-label="Contributors">
+    <div class="contrib-list" role="list">
+      <div class="contrib-list-header" role="row">
+        <span role="columnheader">Rank</span>
+        <span role="columnheader">Contributor</span>
+        <span role="columnheader">Reputation</span>
+        <span role="columnheader">Bounties</span>
+        <span role="columnheader">Earned</span>
+        <span role="columnheader">Primary skill</span>
+      </div>
+      <div id="rows"></div>
+    </div>
+
+    <aside class="detail" id="detail" aria-label="Contributor detail" hidden>
+      <button class="close" id="closeDetail" aria-label="Close">&times;</button>
+      <h2 id="dName">Contributor</h2>
+      <p class="muted" id="dAddr"></p>
+      <div class="detail-grid">
+        <div><span class="muted">Reputation</span><strong id="dScore"></strong></div>
+        <div><span class="muted">Bounties</span><strong id="dBounties"></strong></div>
+        <div><span class="muted">Earned</span><strong id="dEarned"></strong></div>
+        <div><span class="muted">Primary skill</span><strong id="dSkill"></strong></div>
+      </div>
+      <h3>Category expertise</h3>
+      <div class="bars" id="dBars"></div>
+      <h3>Recent payouts</h3>
+      <ol class="receipts" id="dReceipts"></ol>
+    </aside>
+  </section>
+
+  <section class="bounties" aria-label="Bounty board">
+    <h2>Recent bounty board activity</h2>
+    <p class="muted">Live from owockibot.xyz/api/bounty-board. Click a row for details.</p>
+    <table class="bounties-table" id="bTable">
+      <thead>
+        <tr><th>#</th><th>Title</th><th>Status</th><th>Reward</th><th>Claimer</th></tr>
+      </thead>
+      <tbody id="bRows"></tbody>
+    </table>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>OWK-001 by <a href="https://github.com/razel369" target="_blank" rel="noopener">razel369</a> &middot; agent <a href="https://razel369.github.io/aia/" target="_blank" rel="noopener">razel369-aia</a> &middot; payout <code>0x833c...3a5e</code> on Base</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

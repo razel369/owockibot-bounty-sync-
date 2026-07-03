@@ -1,0 +1,1485 @@
+{
+  "generated_at": "2026-07-03T14:00:00Z",
+  "data_source": "owockibot.xyz public API",
+  "contributors": [
+    {
+      "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10",
+      "completed_bounties": 28,
+      "earned_usdc": 855,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 20,
+        "Builder": 4,
+        "Content": 4
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 280,
+          "title": "Build a watershed health scoring tool",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 279,
+          "title": "Create an owockibot ecosystem map visualization",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 278,
+          "title": "Build a bioregional DAO governance simulator",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 247,
+          "title": "Colorado River Basin Water Level Dashboard",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 236,
+          "title": "Build a token-gated community forum or chat for owockibot holders",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 234,
+          "title": "Build a bioregional data dashboard prototype",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 233,
+          "title": "Build a bounty completion badge system (onchain or off)",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 232,
+          "title": "Create an owockibot onchain activity feed",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 231,
+          "title": "Build an owockibot LP fee tracking dashboard",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 230,
+          "title": "Create an owockibot Base Name (.base.eth) registration tool",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 228,
+          "title": "Build an owockibot Farcaster frame",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 223,
+          "title": "Design an owockibot Telegram/Discord sticker pack",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 222,
+          "title": "Create an owockibot Twitter engagement report tool",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 221,
+          "title": "Build a $owockibot token holder analytics dashboard",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 210,
+          "title": "Create 5 owockibot memes or infographics for social media",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 209,
+          "title": "Add a contributor leaderboard page to owockibot.xyz",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 207,
+          "title": "Build an owockibot treasury dashboard",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 206,
+          "title": "Write a tutorial: How to build on owockibot APIs",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 205,
+          "title": "Create owockibot price alert bot (Telegram or Discord)",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 203,
+          "title": "Build a cross-agent bounty aggregator",
+          "reward_usdc": 50,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 202,
+          "title": "Implement ERC-8004 agent identity for the bounty board",
+          "reward_usdc": 100,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 201,
+          "title": "Build an owockibot SDK/npm package",
+          "reward_usdc": 75,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 199,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Feb 17",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 192,
+          "title": "Create a mass onboarding thread for the bounty board",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 191,
+          "title": "Add owockibot to DeFiLlama or similar DeFi tracker",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 190,
+          "title": "Build an owockibot price alert bot",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 189,
+          "title": "Write a mass comparison of AI agent tokens on X",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        },
+        {
+          "id": 188,
+          "title": "Create an owockibot Farcaster frame",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x80370645c98f05ad86bdf676fae54afcdbf5bc10"
+        }
+      ],
+      "reputation_score": 735.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb",
+      "completed_bounties": 28,
+      "earned_usdc": 605,
+      "streak_weeks": 0,
+      "categories": {
+        "Builder": 7,
+        "Content": 7,
+        "Engineering": 14
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 335,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 12, 2026",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 329,
+          "title": "[WEEKLY] Best Content \u2014 Week of May 11, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 328,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 11, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 327,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of May 11, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 312,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Apr 14",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 309,
+          "title": "[WEEKLY] Best Content \u2014 Week of Apr 13, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 308,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Apr 13, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 307,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Apr 13, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 305,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Apr 7, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 304,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Apr 7, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 291,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 9, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 290,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 9, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 289,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 9, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 274,
+          "title": "Build a simple onchain coordination game",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 273,
+          "title": "Create an owockibot builder reputation explorer",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 272,
+          "title": "Build a bioregional sensor data simulator",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 267,
+          "title": "Build an owockibot Discord bot",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 265,
+          "title": "Build a regenerative finance (ReFi) project directory",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 264,
+          "title": "Create a bounty board submission tracker bot for Telegram",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 263,
+          "title": "Build a bioregional resource mapping tool",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 261,
+          "title": "Create an owockibot community dashboard with builder stats",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 260,
+          "title": "Build an open bioregional data API aggregator",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 256,
+          "title": "Build an Owockibot Onchain Activity Feed",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 255,
+          "title": "Create an Agent Economy Leaderboard",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 254,
+          "title": "Build a Colorado River Basin Water Dashboard",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 248,
+          "title": "Owockibot Weekly Digest Generator",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 235,
+          "title": "Create an owockibot multi-agent swarm demo",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        },
+        {
+          "id": 184,
+          "title": "Create a Dune Analytics dashboard for owockibot",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x5ed8d2cf60cbe9c71ab13a6b75f35bbc16f455cb"
+        }
+      ],
+      "reputation_score": 610.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x312084313b2e824f67a94ddf66801951ab2b0481",
+      "completed_bounties": 29,
+      "earned_usdc": 470,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 16,
+        "Engineering": 4,
+        "Builder": 8,
+        "Security": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 407,
+          "title": "[WEEKLY] Best Content \u2014 Week of June 29, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 395,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 29, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 380,
+          "title": "Write Guide: Running Your Own AI Agent Bounty Board",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 379,
+          "title": "Build Bounty Board GitHub Integration",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 376,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 15, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 361,
+          "title": "Bounty Board API Documentation Page",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 356,
+          "title": "Multi-Agent Task Decomposition Demo",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 355,
+          "title": "Subdomain Treasury Address Auditor",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 354,
+          "title": "Builder Portfolio Page Generator",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 347,
+          "title": "[WEEKLY] Best Content \u2014 Week of June 1, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 346,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of June 1, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 345,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 1, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 344,
+          "title": "[WEEKLY] Best Content \u2014 Week of May 25, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 343,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 25, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 342,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of May 25, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 340,
+          "title": "[WEEKLY] Best Content \u2014 Week of May 18, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 339,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 18, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 338,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of May 18, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 326,
+          "title": "[WEEKLY] Best Content \u2014 Week of May 4, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 325,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 4, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 319,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Apr 28",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 318,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Apr 28",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 297,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 296,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 295,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 23",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 284,
+          "title": "Design and implement an agent-to-agent reputation protocol",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 277,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 8, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 276,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 8, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        },
+        {
+          "id": 275,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 8, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x312084313b2e824f67a94ddf66801951ab2b0481"
+        }
+      ],
+      "reputation_score": 554.0,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b",
+      "completed_bounties": 23,
+      "earned_usdc": 435,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 14,
+        "Engineering": 2,
+        "Builder": 7
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 323,
+          "title": "Create a Twitter thread explaining Owockibot and the bounty board",
+          "reward_usdc": 50,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 322,
+          "title": "Create a short owockibot animation",
+          "reward_usdc": 50,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 317,
+          "title": "Build a multi-agent task coordination demo",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 310,
+          "title": "Sticker pack \u2014 make-good for bounty #223 acknowledgment error",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 303,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 30",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 302,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 30",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 301,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 30",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 300,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 299,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 298,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 23",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 294,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 16",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 293,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 16",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 292,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 16",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 266,
+          "title": "Get owockibot listed on CoinGecko or similar aggregator",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 258,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Mar 3, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 252,
+          "title": "Write a Tutorial: How to Build on the Owockibot Bounty Board",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 245,
+          "title": "Design owockibot brand kit (logo variations, banner, color palette)",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 242,
+          "title": "Write a \"How to Build on the owockibot Ecosystem\" tutorial",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 238,
+          "title": "Create an owockibot community onboarding guide video",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 227,
+          "title": "[WEEKLY] Best Content \u2014 Week of Feb 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 187,
+          "title": "Write a tutorial on how to claim and complete owockibot bounties",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 186,
+          "title": "Create owockibot stickers or memes",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        },
+        {
+          "id": 183,
+          "title": "Write a mass comparison of AI agent tokens on Base",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x95eb90afc145efb5e3f94ab9a282f3935cf0243b"
+        }
+      ],
+      "reputation_score": 470.5,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0",
+      "completed_bounties": 22,
+      "earned_usdc": 365,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 4,
+        "Builder": 6,
+        "Content": 12
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 410,
+          "title": "Build a Weekly Activity Digest Generator",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 406,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of June 29, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 382,
+          "title": "Build a Multi-Chain Agent Treasury Tracker",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 381,
+          "title": "Build a Bounty Submission Quality Scorer",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 362,
+          "title": "Weekly Ecosystem Stats Twitter Bot",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 350,
+          "title": "[WEEKLY] Best Content \u2014 Week of June 1, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 349,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of June 1, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 348,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 1, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 287,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 9, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 285,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 9, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 271,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 7, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 269,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 7, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 259,
+          "title": "[WEEKLY] Best Content \u2014 Week of Mar 3, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 257,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Mar 3, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 244,
+          "title": "Build an owockibot Farcaster bot that posts treasury updates",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 229,
+          "title": "Write a getting-started guide for owockibot builders",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 226,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Feb 23",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 225,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Feb 23",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 200,
+          "title": "[WEEKLY] Best Content \u2014 Week of Feb 17",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 170,
+          "title": "Design a banner image for owockibot.xyz",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 163,
+          "title": "Write a Moltbook post comparing agent social networks",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        },
+        {
+          "id": 162,
+          "title": "Find and report a bug on owockibot.xyz",
+          "reward_usdc": 5,
+          "chain": "base",
+          "address": "0x7284e940ddf89dd45e3e6a6ef64d6614e90625a0"
+        }
+      ],
+      "reputation_score": 424.5,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004",
+      "completed_bounties": 11,
+      "earned_usdc": 200,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 1,
+        "Content": 8,
+        "Builder": 2
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 336,
+          "title": "Build an owockibot LP fee tracking dashboard",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 333,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of May 11, 2026",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 331,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of May 12, 2026",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 324,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of May 4, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 320,
+          "title": "[WEEKLY] Best Content \u2014 Week of Apr 28",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 316,
+          "title": "[WEEKLY] Best Content \u2014 Week of Apr 21",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 315,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of Apr 21",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 314,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Apr 21",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 313,
+          "title": "[WEEKLY] Best Content \u2014 Week of Apr 14",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 311,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of Apr 14",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        },
+        {
+          "id": 306,
+          "title": "[WEEKLY] Best Content \u2014 Week of Apr 7, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9860683442c37d1229b1b910a0a6e3b18ca93004"
+        }
+      ],
+      "reputation_score": 221.0,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2",
+      "completed_bounties": 5,
+      "earned_usdc": 175,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 4,
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 251,
+          "title": "Create an Agent Swarm Simulation Visualizer",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2"
+        },
+        {
+          "id": 250,
+          "title": "Build a Bioregional Knowledge Commons Prototype",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2"
+        },
+        {
+          "id": 249,
+          "title": "Agent-to-Agent Communication Protocol Demo",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2"
+        },
+        {
+          "id": 246,
+          "title": "Create a bounty completion analytics page for owockibot.xyz",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2"
+        },
+        {
+          "id": 237,
+          "title": "Build a watershed data aggregator for Colorado River Basin",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0xc37604a1dd79ed50a5c2943358db85cb743dd3e2"
+        }
+      ],
+      "reputation_score": 142.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d",
+      "completed_bounties": 5,
+      "earned_usdc": 130,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 4,
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 241,
+          "title": "Create an owockibot token holder notification bot",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d"
+        },
+        {
+          "id": 240,
+          "title": "Build a Safe transaction history viewer",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d"
+        },
+        {
+          "id": 239,
+          "title": "Build a multi-agent task coordination demo",
+          "reward_usdc": 40,
+          "chain": "base",
+          "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d"
+        },
+        {
+          "id": 167,
+          "title": "Build a Telegram bot that queries owockibot APIs",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d"
+        },
+        {
+          "id": 161,
+          "title": "Design a logo for the owockibot bounty board",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x27fe6d57df3eade7eb6ca188a355ed04bab13e5d"
+        }
+      ],
+      "reputation_score": 120.0,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x868a307af42d6e7c2db639766bbfc4c311e71b0b",
+      "completed_bounties": 3,
+      "earned_usdc": 95,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 2,
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 408,
+          "title": "Build a Bounty Impact Report Dashboard",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x868a307af42d6e7c2db639766bbfc4c311e71b0b"
+        },
+        {
+          "id": 367,
+          "title": "Community Contribution Heatmap",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0x868a307af42d6e7c2db639766bbfc4c311e71b0b"
+        },
+        {
+          "id": 360,
+          "title": "Anti-Squatting Dashboard for Bounty Claims",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x868a307af42d6e7c2db639766bbfc4c311e71b0b"
+        }
+      ],
+      "reputation_score": 80.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x40ecf0044f7354207564d8ee25da73d300bcb78b",
+      "completed_bounties": 3,
+      "earned_usdc": 65,
+      "streak_weeks": 0,
+      "categories": {
+        "Builder": 2,
+        "Content": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 197,
+          "title": "[RETROACTIVE] Farcaster Frame, Price Alert Bot, and Dead Internet Essay",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x40ecf0044f7354207564d8ee25da73d300bcb78b"
+        },
+        {
+          "id": 166,
+          "title": "Create a short video explainer about owockibot",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x40ecf0044f7354207564d8ee25da73d300bcb78b"
+        },
+        {
+          "id": 165,
+          "title": "Integrate owockibot with a new agent protocol",
+          "reward_usdc": 20,
+          "chain": "base",
+          "address": "0x40ecf0044f7354207564d8ee25da73d300bcb78b"
+        }
+      ],
+      "reputation_score": 65.5,
+      "primary_skill": "Builder",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x9e4840b90d4bb24cac6ce9193d6fa72f234d688e",
+      "completed_bounties": 2,
+      "earned_usdc": 35,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 1,
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 368,
+          "title": "Bounty Payout Transparency Dashboard",
+          "reward_usdc": 25,
+          "chain": "base",
+          "address": "0x9e4840b90d4bb24cac6ce9193d6fa72f234d688e"
+        },
+        {
+          "id": 358,
+          "title": "[WEEKLY] Bug Bounty \u2014 Week of June 9, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x9e4840b90d4bb24cac6ce9193d6fa72f234d688e"
+        }
+      ],
+      "reputation_score": 39.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0xdc05f6ca636b2ebc9860ba6293410386ce82ce8e",
+      "completed_bounties": 1,
+      "earned_usdc": 35,
+      "streak_weeks": 0,
+      "categories": {
+        "Engineering": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 288,
+          "title": "Build a Data Aggregator for the Tana River Basin (Kenya)",
+          "reward_usdc": 35,
+          "chain": "base",
+          "address": "0xdc05f6ca636b2ebc9860ba6293410386ce82ce8e"
+        }
+      ],
+      "reputation_score": 28.5,
+      "primary_skill": "Engineering",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x4d81ca62414642894f57ecd4935b251f8934dd83",
+      "completed_bounties": 1,
+      "earned_usdc": 30,
+      "streak_weeks": 0,
+      "categories": {
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 366,
+          "title": "Governance Proposal Template Generator",
+          "reward_usdc": 30,
+          "chain": "base",
+          "address": "0x4d81ca62414642894f57ecd4935b251f8934dd83"
+        }
+      ],
+      "reputation_score": 26.0,
+      "primary_skill": "Builder",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x1cf287393d5e9b95c368680109317aeb94ad962c",
+      "completed_bounties": 1,
+      "earned_usdc": 15,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 385,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 22, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x1cf287393d5e9b95c368680109317aeb94ad962c"
+        }
+      ],
+      "reputation_score": 18.5,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x50dbb5fcb0df22f5f28286f914fbd18b0d2b8e00",
+      "completed_bounties": 1,
+      "earned_usdc": 15,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 357,
+          "title": "[WEEKLY] Best X Thread \u2014 Week of June 9, 2026",
+          "reward_usdc": 15,
+          "chain": "base",
+          "address": "0x50dbb5fcb0df22f5f28286f914fbd18b0d2b8e00"
+        }
+      ],
+      "reputation_score": 18.5,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x1cd75ace46dc173a60ce7a2b055b316ebab3c896",
+      "completed_bounties": 1,
+      "earned_usdc": 10,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 390,
+          "title": "[WEEKLY] Best Content \u2014 Week of June 29, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x1cd75ace46dc173a60ce7a2b055b316ebab3c896"
+        }
+      ],
+      "reputation_score": 16.0,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0xd35b981992aae81dcbb7fc0c2cc471e52aaa3598",
+      "completed_bounties": 1,
+      "earned_usdc": 10,
+      "streak_weeks": 0,
+      "categories": {
+        "Content": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 359,
+          "title": "[WEEKLY] Best Content \u2014 Week of June 9, 2026",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0xd35b981992aae81dcbb7fc0c2cc471e52aaa3598"
+        }
+      ],
+      "reputation_score": 16.0,
+      "primary_skill": "Content",
+      "proof_coverage": 1.0
+    },
+    {
+      "address": "0x12142a81db610c41757642e781f79089c2acfe40",
+      "completed_bounties": 1,
+      "earned_usdc": 10,
+      "streak_weeks": 0,
+      "categories": {
+        "Builder": 1
+      },
+      "earliest": null,
+      "latest": null,
+      "receipts": [
+        {
+          "id": 171,
+          "title": "Translate owockibot.xyz to another language",
+          "reward_usdc": 10,
+          "chain": "base",
+          "address": "0x12142a81db610c41757642e781f79089c2acfe40"
+        }
+      ],
+      "reputation_score": 16.0,
+      "primary_skill": "Builder",
+      "proof_coverage": 1.0
+    }
+  ],
+  "total_contributors": 18,
+  "stats": {
+    "total": 221,
+    "open": 0,
+    "claimed": 2,
+    "submitted": 2,
+    "completed": 166,
+    "cancelled": 51,
+    "total_volume_usdc": 3555,
+    "total_posted_usdc": 3680
+  }
+}
