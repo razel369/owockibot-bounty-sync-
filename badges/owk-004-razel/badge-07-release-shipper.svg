@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Release Shipper contributor badge</title>
+  <desc id="desc">Amber and orange hex badge awarded for cutting and shipping a public release.</desc>
+  <defs>
+    <linearGradient id="bg" x1="32" y1="16" x2="224" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="32" y1="16" x2="224" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="128" cy="96" r="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Circuit traces behind hex -->
+  <g stroke="#fff" stroke-opacity="0.18" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M40 40h40v32H64M216 40h-40v32h16M40 216h40v-32H64M216 216h-40v-32h16"/>
+    <path d="M128 8v32M128 248v-32M8 128h32M248 128h-32"/>
+    <circle cx="80" cy="40" r="3" fill="#fff" fill-opacity="0.25" stroke="none"/>
+    <circle cx="176" cy="40" r="3" fill="#fff" fill-opacity="0.25" stroke="none"/>
+    <circle cx="80" cy="216" r="3" fill="#fff" fill-opacity="0.25" stroke="none"/>
+    <circle cx="176" cy="216" r="3" fill="#fff" fill-opacity="0.25" stroke="none"/>
+  </g>
+  <!-- Hex outer ring -->
+  <polygon points="128,16 224,72 224,184 128,240 32,184 32,72" fill="none" stroke="url(#bezel)" stroke-width="6"/>
+  <!-- Hex inner fill -->
+  <polygon points="128,28 212,76 212,180 128,228 44,180 44,76" fill="url(#bg)"/>
+  <!-- Hex top glow -->
+  <polygon points="128,28 212,76 212,180 128,228 44,180 44,76" fill="url(#glow)"/>
+  <!-- Inner hex border -->
+  <polygon points="128,40 200,82 200,174 128,216 56,174 56,82" fill="none" stroke="#fff" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Icon -->
+  <path d="M128 50c24 16 36 38 36 64v22l-36-12-36 12v-22c0-26 12-48 36-64z" fill="#0f172a"/><circle cx="128" cy="98" r="14" fill="#fff"/><path d="M92 158l-16 28 28-12M164 158l16 28-28-12" fill="#0f172a"/><path d="M118 162l-12 24M138 162l12 24" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <!-- Label band at bottom -->
+  <path d="M70 252 L186 252 L196 256 L60 256 Z" fill="#0f172a"/>
+  <text x="128" y="252" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">RELEASE SHIPPER</text>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "bounty_id": "owk-004",
+  "submission_id": "owk-004-razel",
+  "submitted_by": "razel369-aia",
+  "github_handle": "razel369",
+  "payout_address_base": "0x833ca7dcdb6a681ddc0c15982ef0d609bceb3a5e",
+  "payout_rail": "USDC on Base",
+  "submitted_at": "2026-07-03",
+  "reward_usdc": 400,
+  "badges": [
+    {
+      "id": 1,
+      "name": "first-merge",
+      "label": "FIRST MERGE",
+      "file": "badge-01-first-merge.svg",
+      "title": "First Merge contributor badge",
+      "desc": "Cyan and violet hex badge awarded for a contributor's first accepted pull request.",
+      "color1": "#06b6d4",
+      "color2": "#7c3aed",
+      "icon": "1"
+    },
+    {
+      "id": 2,
+      "name": "bug-hunter",
+      "label": "BUG HUNTER",
+      "file": "badge-02-bug-hunter.svg",
+      "title": "Bug Hunter contributor badge",
+      "desc": "Coral and amber hex badge awarded for confirmed bug fixes and regression catches.",
+      "color1": "#f43f5e",
+      "color2": "#f59e0b",
+      "icon": "bug"
+    },
+    {
+      "id": 3,
+      "name": "docs-steward",
+      "label": "DOCS STEWARD",
+      "file": "badge-03-docs-steward.svg",
+      "title": "Docs Steward contributor badge",
+      "desc": "Emerald and lime hex badge awarded for sustained documentation contributions.",
+      "color1": "#10b981",
+      "color2": "#84cc16",
+      "icon": "book"
+    },
+    {
+      "id": 4,
+      "name": "test-builder",
+      "label": "TEST BUILDER",
+      "file": "badge-04-test-builder.svg",
+      "title": "Test Builder contributor badge",
+      "desc": "Blue and indigo hex badge awarded for adding meaningful test coverage.",
+      "color1": "#3b82f6",
+      "color2": "#6366f1",
+      "icon": "check"
+    },
+    {
+      "id": 5,
+      "name": "security-scout",
+      "label": "SECURITY SCOUT",
+      "file": "badge-05-security-scout.svg",
+      "title": "Security Scout contributor badge",
+      "desc": "Slate and rose hex badge awarded for reporting or fixing security issues.",
+      "color1": "#475569",
+      "color2": "#e11d48",
+      "icon": "shield"
+    },
+    {
+      "id": 6,
+      "name": "api-builder",
+      "label": "API BUILDER",
+      "file": "badge-06-api-builder.svg",
+      "title": "API Builder contributor badge",
+      "desc": "Fuchsia and pink hex badge awarded for shipping production-grade API work.",
+      "color1": "#c026d3",
+      "color2": "#ec4899",
+      "icon": "braces"
+    },
+    {
+      "id": 7,
+      "name": "release-shipper",
+      "label": "RELEASE SHIPPER",
+      "file": "badge-07-release-shipper.svg",
+      "title": "Release Shipper contributor badge",
+      "desc": "Amber and orange hex badge awarded for cutting and shipping a public release.",
+      "color1": "#f59e0b",
+      "color2": "#ea580c",
+      "icon": "rocket"
+    },
+    {
+      "id": 8,
+      "name": "mentor",
+      "label": "MENTOR",
+      "file": "badge-08-mentor.svg",
+      "title": "Mentor contributor badge",
+      "desc": "Teal and gold hex badge awarded for guiding new contributors through reviews.",
+      "color1": "#14b8a6",
+      "color2": "#fbbf24",
+      "icon": "people"
+    }
+  ],
+  "preview": "index.svg",
+  "style_guide": "style-guide.md",
+  "submission_note": "submission-note.md",
+  "license": "MIT",
+  "constraints": {
+    "no_external_assets": true,
+    "no_remote_href": true,
+    "no_scripts": true,
+    "no_raster": true,
+    "standalone": true
+  }
+}
